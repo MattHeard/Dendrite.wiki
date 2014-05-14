@@ -1,0 +1,1 @@
+Our design documents will initially take a Question & Answer format so that we can explore the ideas behind design choices that have already been made. In the future, principles shared throughout the Questions & Answers will be collected into one place, so that future design decisions can be made consistently with these principles in mind.
